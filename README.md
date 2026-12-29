@@ -17,6 +17,7 @@ Aspiring **MIS Executive & Junior Data Analyst** skilled in **Advanced Excel, SQ
 - **Key Findings:**
   - **Total Sales:** `$2,297,200.86` | **Total Profit:** `$286,397.02` (**12.5% margin**)
   - **3 Loss-Making Sub-Categories:** `Tables` (-$17,725), `Bookcases` (-$3,473), `Supplies` (-$1,189)
+  - [Superstore Executive MIS Dashboard](Superstore_Dashboard.png)
 
 ---
 
