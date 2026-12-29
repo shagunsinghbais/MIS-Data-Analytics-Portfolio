@@ -77,5 +77,4 @@ Aspiring **MIS Executive, Reporting Analyst & Junior Data Analyst** with hands-o
 
 ## Contact
 - **GitHub:** https://github.com/shagunsinghbais/MIS-Data-Analytics-Portfolio
-- **LinkedIn:** *(paste your LinkedIn URL here)*
-- **Email:** *(paste your Email here)*
+- **LinkedIn:** https://www.linkedin.com/in/shagunsinghbais/
